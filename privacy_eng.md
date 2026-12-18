@@ -2,6 +2,12 @@
 
 Last updated: November 4, 2026
 
+### Rome Walks
+
+The [Rome Walks Privacy Policy](https://ventskus-roman.github.io/policy/rome-walks-privacy) covers this app separately, including maps, purchases and optional usage analytics. Updated December 18, 2026. [По-русски](https://ventskus-roman.github.io/policy/rome-walks-privacy#ru).
+
+The sections below apply to other apps.
+
 The application uses the information you provide and the pseudonymous identifiers and purchase information described below. For Keto AI Scanner, this information is processed by our server and the service providers described below to provide app functionality. It is not used for advertising or tracking.
 
 ### AI processing (Keto AI Scanner)
