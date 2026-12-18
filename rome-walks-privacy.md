@@ -1,9 +1,7 @@
 ---
-title: "Rome Walks | Privacy Policy"
+title: "Rome Walks Privacy Policy"
 description: "How Rome Walks uses information for walks, purchases and optional analytics."
 ---
-
-# Rome Walks Privacy Policy
 
 Updated December 18, 2026 · [По-русски](#ru)
 
